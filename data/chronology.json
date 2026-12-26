@@ -128,6 +128,7 @@
   ],
   "events": [
     {
+      "id": "fr-mcgivney-convenes-the-first-meeting",
       "year": 1881,
       "date": "1881-10-02",
       "dateVerified": true,
@@ -144,6 +145,7 @@
       ]
     },
     {
+      "id": "first-general-meeting-as-knights-of-columbus",
       "year": 1882,
       "date": "1882-02-06",
       "dateVerified": true,
@@ -161,6 +163,7 @@
       ]
     },
     {
+      "id": "connecticut-legislature-charters-the-order",
       "year": 1882,
       "date": "1882-03-29",
       "dateVerified": true,
@@ -176,6 +179,7 @@
       ]
     },
     {
+      "id": "san-salvador-council-no-1-is-instituted",
       "year": 1882,
       "date": "1882-05-15",
       "dateVerified": true,
@@ -190,6 +194,7 @@
       ]
     },
     {
+      "id": "fr-mcgivney-dies-at-38",
       "year": 1890,
       "date": "1890-08-14",
       "dateVerified": true,
@@ -206,6 +211,7 @@
       ]
     },
     {
+      "id": "membership-opened-to-associate-members",
       "year": 1892,
       "dateVerified": false,
       "dateNote": "1892; day not established in the sources reached.",
@@ -221,6 +227,7 @@
       ]
     },
     {
+      "id": "first-vatican-acknowledgment",
       "year": 1895,
       "dateVerified": false,
       "dateNote": "1895; day not established in the sources reached.",
@@ -235,6 +242,7 @@
       ]
     },
     {
+      "id": "first-council-outside-the-united-states",
       "year": 1897,
       "date": "1897-11-25",
       "dateVerified": true,
@@ -249,6 +257,7 @@
       ]
     },
     {
+      "id": "fourth-degree-is-exemplified-for-the-first-time",
       "year": 1900,
       "date": "1900-02-22",
       "dateVerified": true,
@@ -264,6 +273,7 @@
       ]
     },
     {
+      "id": "first-councils-in-the-philippines-and-mexico",
       "year": 1905,
       "dateVerified": false,
       "dateNote": "Manila's charter was granted at the national directors' meeting of Monday 9 January 1905, per a New Haven paper two days later; the council's institution day is not attested in any period source reached. Guadalupe Council's institution in September 1905 rests on Supreme Knight Hearn's own reports, with no day given — a November 1905 Catholic report still spoke of it as forthcoming — and its charter class received the degrees on 21–22 February 1906.",
@@ -281,6 +291,7 @@
       ]
     },
     {
+      "id": "knights-of-peter-claver-are-founded",
       "year": 1909,
       "date": "1909-11-07",
       "dateVerified": true,
@@ -297,6 +308,7 @@
       ]
     },
     {
+      "id": "fabricated-fourth-degree-oath-enters",
       "year": 1912,
       "dateVerified": false,
       "dateNote": "October–November 1912, during the congressional campaign; sources disagree on where the text first appeared — Time in 1928 wrote that it 'was circulated first in Chester County, Pa., about 1912', while Time in 1960 traced it to a tract mailed from Aurora, Missouri. Authorship is unknown per all sources reached.",
@@ -313,6 +325,7 @@
       ]
     },
     {
+      "id": "house-committee-brands-the-oath-spurious",
       "year": 1913,
       "date": "1913-02-15",
       "dateVerified": true,
@@ -329,6 +342,7 @@
       ]
     },
     {
+      "id": "first-criminal-libel-trial-over-the-oath",
       "year": 1913,
       "date": "1913-02-18",
       "dateVerified": false,
@@ -345,6 +359,7 @@
       ]
     },
     {
+      "id": "philadelphia-arrests",
       "year": 1913,
       "date": "1913-02-19",
       "dateVerified": true,
@@ -364,6 +379,7 @@
       ]
     },
     {
+      "id": "megonegal-pleads-guilty",
       "year": 1914,
       "date": "1914-01-30",
       "dateVerified": false,
@@ -379,6 +395,7 @@
       ]
     },
     {
+      "id": "morrisons-convicted",
       "year": 1914,
       "date": "1914-07-29",
       "dateVerified": true,
@@ -397,6 +414,7 @@
       ]
     },
     {
+      "id": "commission-on-religious-prejudices-is-created",
       "year": 1914,
       "dateVerified": true,
       "dateNote": "August 1914, at the Supreme Council's annual convention in St. Paul, Minnesota, per the Commission's own published reports; the day is not stated there.",
@@ -414,6 +432,7 @@
       ]
     },
     {
+      "id": "people-v-turner",
       "year": 1915,
       "date": "1915-11-12",
       "dateVerified": true,
@@ -429,6 +448,7 @@
       ]
     },
     {
+      "id": "commission-on-religious-prejudices-final-report",
       "year": 1917,
       "dateVerified": false,
       "dateNote": "The Commission's reports were published 1915–1917; the final report is dated 1917.",
@@ -444,6 +464,7 @@
       ]
     },
     {
+      "id": "crane-v-state",
       "year": 1917,
       "date": "1917-08-27",
       "dateVerified": true,
@@ -459,6 +480,7 @@
       ]
     },
     {
+      "id": "k-of-c-huts-of-the-first-world-war",
       "year": 1917,
       "dateVerified": false,
       "dateNote": "1917; the hut program began after the U.S. declaration of war on 6 April 1917.",
@@ -475,6 +497,7 @@
       ]
     },
     {
+      "id": "benedict-xv-receives-a-knights-delegation",
       "year": 1920,
       "date": "1920-08-28",
       "dateVerified": true,
@@ -489,6 +512,7 @@
       ]
     },
     {
+      "id": "fr-james-e-coyle-knights-chaplain-is-shot-dead",
       "year": 1921,
       "date": "1921-08-11",
       "dateVerified": true,
@@ -505,6 +529,7 @@
       ]
     },
     {
+      "id": "oregon-passes-the-klan-backed-compulsory",
       "year": 1922,
       "date": "1922-11-07",
       "dateVerified": true,
@@ -521,6 +546,7 @@
       ]
     },
     {
+      "id": "carnegie-repels-a-klan-march",
       "year": 1923,
       "date": "1923-08-25",
       "dateVerified": true,
@@ -536,6 +562,7 @@
       ]
     },
     {
+      "id": "people-v-gordan",
       "year": 1923,
       "date": "1923-09-05",
       "dateVerified": true,
@@ -550,6 +577,7 @@
       ]
     },
     {
+      "id": "klan-press-keeps-the-oath-in-circulation",
       "year": 1923,
       "dateVerified": false,
       "dateNote": "The digitized run of the Fiery Cross covers 1922–1924; the items cited include a front-page piece of 2 April 1923 and an item of 8 August 1924. Content verified only via the archive's search index — snippets, not full page reads.",
@@ -564,6 +592,7 @@
       ]
     },
     {
+      "id": "bugg-v-state",
       "year": 1924,
       "date": "1924-04-09",
       "dateVerified": true,
@@ -580,6 +609,7 @@
       ]
     },
     {
+      "id": "racial-contributions-series",
       "year": 1924,
       "dateVerified": false,
       "dateNote": "1924 imprints, all three verified in Internet Archive scans. The Order's account says the Historical Commission was established in 1921 and published the series 'three years later'; no 1923 imprint was found.",
@@ -598,6 +628,7 @@
       ]
     },
     {
+      "id": "notre-dame-students",
       "year": 1924,
       "date": "1924-05-17",
       "dateVerified": true,
@@ -612,6 +643,7 @@
       ]
     },
     {
+      "id": "columbian-squires-are-established",
       "year": 1925,
       "dateVerified": false,
       "dateNote": "1925; established at that year's Supreme Council meeting, day not established in the sources reached.",
@@ -626,6 +658,7 @@
       ]
     },
     {
+      "id": "pierce-v-society-of-sisters-strikes-down",
       "year": 1925,
       "date": "1925-06-01",
       "dateVerified": true,
@@ -643,6 +676,7 @@
       ]
     },
     {
+      "id": "klans-steep-decline-begins",
       "year": 1925,
       "date": "1925-11-14",
       "dateVerified": true,
@@ -661,6 +695,7 @@
       ]
     },
     {
+      "id": "order-takes-mexicos-persecution-to-president",
       "year": 1926,
       "dateVerified": false,
       "dateNote": "1926; the day of the Coolidge meeting was not established in the sources reached.",
@@ -676,6 +711,7 @@
       ]
     },
     {
+      "id": "pius-xi-names-the-knights-in-iniquis",
       "year": 1926,
       "date": "1926-11-18",
       "dateVerified": true,
@@ -690,6 +726,7 @@
       ]
     },
     {
+      "id": "supreme-knight-carmody-meets-president-roosevelt",
       "year": 1935,
       "date": "1935-07-08",
       "dateVerified": true,
@@ -704,6 +741,7 @@
       ]
     },
     {
+      "id": "people-v-edmondson",
       "year": 1938,
       "date": "1938-05-10",
       "dateVerified": true,
@@ -718,6 +756,7 @@
       ]
     },
     {
+      "id": "oath-floods-the-al-smith-campaign",
       "year": 1928,
       "dateVerified": false,
       "dateNote": "September–October 1928, during the presidential campaign. Time's report is dated 3 September 1928; the surviving reward notice ran 26 October 1928.",
@@ -734,6 +773,7 @@
       ]
     },
     {
+      "id": "alumbaugh-v-state",
       "year": 1929,
       "date": "1929-06-11",
       "dateVerified": true,
@@ -751,6 +791,7 @@
       ]
     },
     {
+      "id": "board-adds-under-god-to-the-pledge-at-its-own",
       "year": 1951,
       "dateVerified": false,
       "dateNote": "April 1951; the day, 22 April, appears in the Order's own account as republished in the Congressional Record (2002) and in diocesan press (1999) — but every source pinning the day traces to the Order's narrative, and no independent period attestation has been located.",
@@ -766,6 +807,7 @@
       ]
     },
     {
+      "id": "supreme-convention-petitions-congress",
       "year": 1952,
       "dateVerified": false,
       "dateNote": "August 1952; day of the resolution not established in the sources reached.",
@@ -780,6 +822,7 @@
       ]
     },
     {
+      "id": "under-god-enters-the-national-pledge",
       "year": 1954,
       "date": "1954-06-14",
       "dateVerified": true,
@@ -795,6 +838,7 @@
       ]
     },
     {
+      "id": "oath-resurfaces-against-john-f-kennedy",
       "year": 1960,
       "dateVerified": false,
       "dateNote": "August 1960; Time's debunking is dated 22 August 1960. The circulation itself ran through the campaign season.",
@@ -811,6 +855,7 @@
       ]
     },
     {
+      "id": "mcdevitt-moves-against-racial-exclusion",
       "year": 1964,
       "dateVerified": false,
       "dateNote": "1964; McDevitt took office that year, and the admission-policy reform he began is dated by the Order's timeline to his first years in office.",
@@ -826,6 +871,7 @@
       ]
     },
     {
+      "id": "centennial-convention",
       "year": 1982,
       "dateVerified": false,
       "dateNote": "August 1982; day of the convention address not established in the sources reached.",
@@ -841,6 +887,7 @@
       ]
     },
     {
+      "id": "cause-of-fr-mcgivney-is-opened",
       "year": 1997,
       "dateVerified": false,
       "dateNote": "December 1997; day not established in the sources reached.",
@@ -856,6 +903,7 @@
       ]
     },
     {
+      "id": "canonization-of-the-mexican-martyrs",
       "year": 2000,
       "date": "2000-05-21",
       "dateVerified": true,
@@ -872,6 +920,7 @@
       ]
     },
     {
+      "id": "mcgivney-declared-venerable",
       "year": 2008,
       "date": "2008-03-15",
       "dateVerified": true,
@@ -889,6 +938,7 @@
       ]
     },
     {
+      "id": "ultrasound-initiative-launches",
       "year": 2009,
       "date": "2009-01-22",
       "dateVerified": false,
@@ -904,6 +954,7 @@
       ]
     },
     {
+      "id": "100-billion-in-force",
       "year": 2015,
       "dateVerified": false,
       "dateNote": "2015; the Seoul charters are dated 18 April 2015 by the Order's timeline.",
@@ -918,6 +969,7 @@
       ]
     },
     {
+      "id": "persecuted-christians-relief-and-the-genocide",
       "year": 2016,
       "dateVerified": false,
       "dateNote": "The State Department genocide declaration was made in March 2016; the Order's relief campaigns ran from 2014.",
@@ -932,6 +984,7 @@
       ]
     },
     {
+      "id": "senators-question-a-judicial-nominee-over",
       "year": 2018,
       "date": "2018-12-05",
       "dateVerified": true,
@@ -948,6 +1001,7 @@
       ]
     },
     {
+      "id": "fr-mcgivney-is-beatified",
       "year": 2020,
       "date": "2020-10-31",
       "dateVerified": true,
@@ -963,6 +1017,7 @@
       ]
     },
     {
+      "id": "patrick-e-kelly-becomes-the-14th-supreme-knight",
       "year": 2021,
       "date": "2021-03-01",
       "dateVerified": true,
@@ -977,6 +1032,7 @@
       ]
     },
     {
+      "id": "ukraine-solidarity-fund",
       "year": 2022,
       "dateVerified": false,
       "dateNote": "2022; the fund figures are as reported by the Order in mid-March 2022.",
@@ -991,6 +1047,7 @@
       ]
     },
     {
+      "id": "142nd-supreme-convention-reports-record-giving",
       "year": 2024,
       "date": "2024-08-06",
       "dateVerified": true,
@@ -1007,6 +1064,7 @@
   ],
   "figures": [
     {
+      "id": "bl-michael-j-mcgivney",
       "name": "Bl. Michael J. McGivney",
       "role": "Founder of the Knights of Columbus; curate of St. Mary's, New Haven, at the founding; died at 38 in 1890; declared Venerable in 2008 and beatified on 31 October 2020",
       "dates": "12 August 1852 – 14 August 1890",
@@ -1018,6 +1076,7 @@
       ]
     },
     {
+      "id": "james-t-mullen",
       "name": "James T. Mullen",
       "role": "First Supreme Knight (1882–1886); presided at the institution of 22 of the Order's first 38 councils, per the Order's timeline. He declined re-election in May 1886, when the Board of Government chose John J. Phelan, per a New Haven paper of the day",
       "dates": "1847–1891",
@@ -1028,6 +1087,7 @@
       ]
     },
     {
+      "id": "james-a-flaherty",
       "name": "James A. Flaherty",
       "role": "Supreme Knight 1909–1927 — elected at the Mobile convention on 4 August 1909, assuming charge in New Haven on 1 September; led the Order through the bogus-oath years, the First World War hut program and the 1926 meeting with President Coolidge on Mexico",
       "dates": "1853–1937",
@@ -1039,6 +1099,7 @@
       ]
     },
     {
+      "id": "patrick-henry-callahan",
       "name": "Patrick Henry Callahan",
       "role": "Louisville industrialist; chairman of the Order's Commission on Religious Prejudices (1914–1917), the Order's organized answer to the anti-Catholic press campaign of the bogus-oath years",
       "dates": "1866–1940",
@@ -1049,6 +1110,7 @@
       ]
     },
     {
+      "id": "martin-h-carmody",
       "name": "Martin H. Carmody",
       "role": "Supreme Knight 1927–1939 — elected at the Portland, Oregon, convention in August 1927; continued the Order's advocacy on the Mexican persecution, meeting President Roosevelt in 1935",
       "dates": "1872–1950",
@@ -1060,6 +1122,7 @@
       ]
     },
     {
+      "id": "luke-e-hart",
       "name": "Luke E. Hart",
       "role": "Supreme Knight 1953–1964; first to reside in New Haven; drove the campaign that put \"under God\" into the national Pledge of Allegiance in 1954",
       "dates": "1880–1964",
@@ -1070,6 +1133,7 @@
       ]
     },
     {
+      "id": "john-w-mcdevitt",
       "name": "John W. McDevitt",
       "role": "Supreme Knight 1964–1977; made it a first priority to amend admission policies \"to counter charges of racial discrimination\", in the Order's words; said in 1966 that the Order must be more than \"a fortress\"",
       "dates": "1906–1998",
@@ -1079,6 +1143,7 @@
       ]
     },
     {
+      "id": "virgil-c-dechant",
       "name": "Virgil C. Dechant",
       "role": "Supreme Knight 1977–2000, the longest modern tenure; era of close Vatican partnership, from the restoration of St. Peter's facade to the John Paul II Institute",
       "dates": "1930–2020",
@@ -1089,6 +1154,7 @@
       ]
     },
     {
+      "id": "carl-a-anderson",
       "name": "Carl A. Anderson",
       "role": "Supreme Knight 2000–2021; led the Order's global expansion (Poland, Ukraine, Korea), the Ultrasound Initiative, the persecuted-Christians campaigns and the beatification of the founder",
       "dates": "born 1951",
@@ -1099,6 +1165,7 @@
       ]
     },
     {
+      "id": "patrick-e-kelly",
       "name": "Patrick E. Kelly",
       "role": "Fourteenth Supreme Knight, in office since 1 March 2021; led the Ukraine Solidarity Fund and delivered the record-giving report of 2024",
       "dates": "born 1963",
@@ -1363,6 +1430,7 @@
       }
     ]
   },
+  "sourcing": {},
   "references": [
     {
       "id": "kofc-history-timeline",
