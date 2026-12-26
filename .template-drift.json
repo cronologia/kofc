@@ -3,7 +3,7 @@
   "customized": {
     "renderPage": {
       "reason": "the Klan dossier teaser section and its nav link (conflict.js)",
-      "base": "ad7f7a46fe89"
+      "base": "4ba34932b541"
     },
     "main": {
       "reason": "writes the dossier page for each locale (conflict.js)",
