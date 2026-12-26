@@ -1,0 +1,198 @@
+{
+  "title": { "pt": "Os Cavaleiros de Colombo" },
+  "subtitle": { "pt": "A Ordem, o juramento forjado e as campanhas anticatólicas nos Estados Unidos" },
+  "series": { "pt": "Cronologia" },
+  "note": { "pt": "As citações de fontes em inglês foram traduzidas por este projeto. O original vem entre parênteses quando a escolha das palavras importa." },
+  "parts": [
+    {
+      "title": { "pt": "A fundação" },
+      "chapters": [
+        {
+          "id": "um-porao-em-new-haven",
+          "status": "written",
+          "title": { "pt": "Um porão em New Haven" },
+          "summary": { "pt": "De uma reunião de paróquia, em 1881, a uma ordem com conselhos em Manila e na Cidade do México." },
+          "events": [
+            "fr-mcgivney-convenes-the-first-meeting",
+            "first-general-meeting-as-knights-of-columbus",
+            "connecticut-legislature-charters-the-order",
+            "san-salvador-council-no-1-is-instituted",
+            "fr-mcgivney-dies-at-38",
+            "membership-opened-to-associate-members",
+            "first-vatican-acknowledgment",
+            "first-council-outside-the-united-states",
+            "fourth-degree-is-exemplified-for-the-first-time",
+            "first-councils-in-the-philippines-and-mexico"
+          ]
+        }
+      ]
+    },
+    {
+      "title": { "pt": "O juramento forjado" },
+      "chapters": [
+        {
+          "id": "uma-eleicao-na-pensilvania",
+          "status": "planned",
+          "title": { "pt": "Uma eleição na Pensilvânia" },
+          "summary": { "pt": "Um texto fabricado entra numa campanha, e uma comissão da Câmara o declara espúrio." },
+          "events": [
+            "fabricated-fourth-degree-oath-enters",
+            "house-committee-brands-the-oath-spurious"
+          ]
+        },
+        {
+          "id": "no-banco-dos-reus",
+          "status": "planned",
+          "title": { "pt": "No banco dos réus" },
+          "summary": { "pt": "Os processos por difamação e a comissão criada pela Ordem, de 1913 a 1917." },
+          "events": [
+            "first-criminal-libel-trial-over-the-oath",
+            "philadelphia-arrests",
+            "megonegal-pleads-guilty",
+            "morrisons-convicted",
+            "commission-on-religious-prejudices-is-created",
+            "people-v-turner",
+            "commission-on-religious-prejudices-final-report",
+            "crane-v-state"
+          ]
+        }
+      ]
+    },
+    {
+      "title": { "pt": "Entre duas guerras" },
+      "chapters": [
+        {
+          "id": "as-cabanas-da-guerra",
+          "status": "planned",
+          "title": { "pt": "As cabanas da guerra" },
+          "summary": { "pt": "O serviço aos soldados, quem podia entrar, e uma audiência em Roma." },
+          "events": [
+            "k-of-c-huts-of-the-first-world-war",
+            "benedict-xv-receives-a-knights-delegation"
+          ]
+        },
+        {
+          "id": "a-decada-do-klan",
+          "status": "planned",
+          "title": { "pt": "A década do Klan" },
+          "summary": { "pt": "Crimes, leis, tribunais e livros, de 1921 a 1925." },
+          "events": [
+            "fr-james-e-coyle-knights-chaplain-is-shot-dead",
+            "oregon-passes-the-klan-backed-compulsory",
+            "carnegie-repels-a-klan-march",
+            "people-v-gordan",
+            "klan-press-keeps-the-oath-in-circulation",
+            "bugg-v-state",
+            "racial-contributions-series",
+            "notre-dame-students",
+            "pierce-v-society-of-sisters-strikes-down",
+            "klans-steep-decline-begins"
+          ]
+        },
+        {
+          "id": "mexico",
+          "status": "planned",
+          "title": { "pt": "México" },
+          "summary": { "pt": "A perseguição religiosa no México, levada a dois presidentes e citada por um papa." },
+          "events": [
+            "order-takes-mexicos-persecution-to-president",
+            "pius-xi-names-the-knights-in-iniquis",
+            "supreme-knight-carmody-meets-president-roosevelt"
+          ]
+        },
+        {
+          "id": "um-candidato-catolico",
+          "status": "planned",
+          "title": { "pt": "Um candidato católico" },
+          "summary": { "pt": "O texto fabricado na campanha de 1928 e nos últimos processos." },
+          "events": [
+            "oath-floods-the-al-smith-campaign",
+            "alumbaugh-v-state",
+            "people-v-edmondson"
+          ]
+        }
+      ]
+    },
+    {
+      "title": { "pt": "Depois" },
+      "chapters": [
+        {
+          "id": "quem-ficava-de-fora",
+          "status": "planned",
+          "title": { "pt": "Quem ficava de fora" },
+          "summary": { "pt": "Os católicos negros e a admissão na Ordem, de 1909 a 1964." },
+          "events": [
+            "knights-of-peter-claver-are-founded",
+            "mcdevitt-moves-against-racial-exclusion"
+          ]
+        },
+        {
+          "id": "sob-deus",
+          "status": "planned",
+          "title": { "pt": "Sob Deus" },
+          "summary": { "pt": "Duas palavras no Juramento à Bandeira, e o texto fabricado contra Kennedy." },
+          "events": [
+            "board-adds-under-god-to-the-pledge-at-its-own",
+            "supreme-convention-petitions-congress",
+            "under-god-enters-the-national-pledge",
+            "oath-resurfaces-against-john-f-kennedy"
+          ]
+        },
+        {
+          "id": "a-causa-do-fundador",
+          "status": "planned",
+          "title": { "pt": "A causa do fundador" },
+          "summary": { "pt": "Os juízos de Roma sobre pessoas: os mártires mexicanos e o padre McGivney." },
+          "events": [
+            "cause-of-fr-mcgivney-is-opened",
+            "canonization-of-the-mexican-martyrs",
+            "mcgivney-declared-venerable",
+            "fr-mcgivney-is-beatified"
+          ]
+        },
+        {
+          "id": "a-ordem-desde-1982",
+          "status": "planned",
+          "title": { "pt": "A Ordem desde 1982" },
+          "summary": { "pt": "Programas, números e uma sabatina no Senado." },
+          "events": [
+            "centennial-convention",
+            "ultrasound-initiative-launches",
+            "persecuted-christians-relief-and-the-genocide",
+            "senators-question-a-judicial-nominee-over",
+            "patrick-e-kelly-becomes-the-14th-supreme-knight",
+            "ukraine-solidarity-fund",
+            "142nd-supreme-convention-reports-record-giving"
+          ]
+        }
+      ]
+    }
+  ],
+  "omitted": [
+    {
+      "event": "columbian-squires-are-established",
+      "reason": { "pt": "É o ramo juvenil da própria Ordem. A cronologia o conhece só pela linha do tempo da Ordem, e nenhum capítulo depende dele." }
+    },
+    {
+      "event": "100-billion-in-force",
+      "reason": { "pt": "É um marco de seguros e de expansão que só a própria Ordem relata. O livro prefere números com data e com quem os informou, e os reserva para o último capítulo." }
+    }
+  ],
+  "figures": [
+    {
+      "id": "fontes-do-capitulo-1",
+      "key": "sourcing",
+      "events": "chapter",
+      "title": { "pt": "Em quantas fontes se apoia cada década deste capítulo" }
+    }
+  ],
+  "people": [
+    { "id": "bl-michael-j-mcgivney", "index": "McGivney, Michael J." },
+    { "id": "james-t-mullen", "index": "Mullen, James T." },
+    { "id": "john-j-phelan", "index": "Phelan, John J." },
+    { "id": "p-p-lawlor", "index": "Lawlor, P. P." },
+    { "id": "francesco-satolli", "index": "Satolli, Francesco" },
+    { "id": "edward-l-hearn", "index": "Hearn, Edward L." },
+    { "id": "edward-hearn-encyclopedia", "index": "Hearn, Edward (autor do verbete da Catholic Encyclopedia)" }
+  ]
+}

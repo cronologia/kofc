@@ -1438,7 +1438,8 @@
       "url": "https://www.kofc.org/en/who-we-are/our-history/index.html",
       "publisher": "Knights of Columbus",
       "publisherNote": "The Order's own narrative timeline; self-crediting on contested items, and attributed as such where used alone.",
-      "type": "official"
+      "type": "official",
+      "lang": "en"
     },
     {
       "id": "kofc-leadership-stats",
@@ -1492,9 +1493,12 @@
       "id": "cathen-1913-kofc",
       "title": "Knights of Columbus — The Catholic Encyclopedia (1913)",
       "url": "https://www.newadvent.org/cathen/08670c.htm",
-      "publisher": "Robert Appleton Company (1913), via New Advent",
+      "publisher": "Robert Appleton Company, via New Advent",
       "publisherNote": "Period Catholic reference, sympathetic; source for the founding-era dates and the 1910 membership datum.",
-      "type": "encyclopedia"
+      "type": "encyclopedia",
+      "author": "Edward Hearn",
+      "issued": "1910",
+      "lang": "en"
     },
     {
       "id": "cthistory-charter",
@@ -1502,7 +1506,9 @@
       "url": "https://connecticuthistory.org/knights-of-columbus-chartered-today-in-history/",
       "publisher": "ConnecticutHistory.org (CT Humanities)",
       "publisherNote": "State humanities project; independent of the Order.",
-      "type": "web"
+      "type": "web",
+      "issued": "2019-03-29",
+      "lang": "en"
     },
     {
       "id": "columbia-under-god",
@@ -1526,15 +1532,19 @@
       "url": "https://www.fathermcgivney.org/his-life/",
       "publisher": "Father McGivney Guild (Knights of Columbus)",
       "publisherNote": "Biography in a hagiographic register; used for life dates.",
-      "type": "official"
+      "type": "official",
+      "lang": "en"
     },
     {
       "id": "cna-beatification",
       "title": "Fr. Michael McGivney, holy priest and Knights of Columbus founder, beatified",
       "url": "https://www.ewtnnews.com/world/us/fr-michael-mcgivney-holy-priest-and-knights-of-columbus-founder-beatified?redirectedfrom=cna",
-      "publisher": "Catholic News Agency / EWTN News, 31 October 2020",
+      "publisher": "Catholic News Agency / EWTN News",
       "publisherNote": "Catholic press; beatification details including the Schachle miracle.",
-      "type": "news"
+      "type": "news",
+      "author": "Christine Rousselle",
+      "issued": "2020-10-31",
+      "lang": "en"
     },
     {
       "id": "vatican-news-beatification",
@@ -1582,7 +1592,8 @@
       "url": "https://www.encyclopedia.com/religion/encyclopedias-almanacs-transcripts-and-maps/daughters-isabella",
       "publisher": "Encyclopedia.com (New Catholic Encyclopedia)",
       "publisherNote": "Reference entry; source for the 1897 Russell Circle origin.",
-      "type": "encyclopedia"
+      "type": "encyclopedia",
+      "lang": "en"
     },
     {
       "id": "columbiettes-history",
@@ -1630,7 +1641,9 @@
       "url": "https://www.congress.gov/62/crecb/1913/02/15/GPO-CRECB-1913-pt4-v49-3-2.pdf",
       "publisher": "U.S. Government Publishing Office, via congress.gov",
       "publisherNote": "The primary record: the committee report reproducing the fabricated oath as an exhibit, Butler's repudiation, and the finding that it was spurious.",
-      "type": "archive"
+      "type": "archive",
+      "issued": "1913-02-15",
+      "lang": "en"
     },
     {
       "id": "kofc-criminal-libel-pamphlet-1914",
@@ -1950,7 +1963,9 @@
       "url": "https://www.loc.gov/resource/sn82015483/1882-02-08/ed-1/?sp=2",
       "publisher": "Library of Congress, Chronicling America",
       "publisherNote": "Contemporaneous report of the first general meeting of the Knights of Columbus, held Monday 6 February 1882 at St. Mary’s.",
-      "type": "news"
+      "type": "news",
+      "issued": "1882-02-08",
+      "lang": "en"
     },
     {
       "id": "waterbury-democrat-1890-08-14",
@@ -1958,7 +1973,9 @@
       "url": "https://www.loc.gov/resource/sn94053256/1890-08-14/ed-1/?sp=4",
       "publisher": "Library of Congress, Chronicling America",
       "publisherNote": "Same-day obituary; records the illness from influenza, the January pneumonia and the decline.",
-      "type": "news"
+      "type": "news",
+      "issued": "1890-08-14",
+      "lang": "en"
     },
     {
       "id": "birmingham-age-herald-1921-08-12",
@@ -2054,7 +2071,9 @@
       "url": "https://www.loc.gov/resource/sn82015483/1886-05-18/ed-1/?sp=4",
       "publisher": "Library of Congress, Chronicling America",
       "publisherNote": "Secular daily in the Order's home city; reports Mullen declining re-election and Phelan's election.",
-      "type": "news"
+      "type": "news",
+      "issued": "1886-05-18",
+      "lang": "en"
     },
     {
       "id": "nytrib-1909-08-05",
@@ -2094,7 +2113,9 @@
       "url": "https://www.loc.gov/resource/sn84020358/1905-01-11/ed-1/?sp=7",
       "publisher": "Library of Congress, Chronicling America",
       "publisherNote": "Secular daily in the Order's home city; reports the national directors granting the Manila charter at their meeting of the previous Monday.",
-      "type": "news"
+      "type": "news",
+      "issued": "1905-01-11",
+      "lang": "en"
     },
     {
       "id": "nhunion-1906-06-05",
@@ -2102,7 +2123,9 @@
       "url": "https://www.loc.gov/resource/sn92051126/1906-06-05/ed-1/?sp=5",
       "publisher": "Library of Congress, Chronicling America",
       "publisherNote": "Secular daily printing the Supreme Knight's own report: the first Mexican council \"instituted in the City of Mexico last September\".",
-      "type": "news"
+      "type": "news",
+      "issued": "1906-06-05",
+      "lang": "en"
     },
     {
       "id": "abq-citizen-1906-03-01",
@@ -2110,7 +2133,9 @@
       "url": "https://www.loc.gov/resource/sn84020615/1906-03-01/ed-1/?sp=6",
       "publisher": "Library of Congress, Chronicling America",
       "publisherNote": "Secular daily; a returning local Knight's account of the February 1906 charter-class ceremonies.",
-      "type": "news"
+      "type": "news",
+      "issued": "1906-03-01",
+      "lang": "en"
     },
     {
       "id": "chicago-native-son-2000",
