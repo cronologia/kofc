@@ -51,9 +51,10 @@ storyline, not scattered.
   W. E. B. Du Bois, *The Gift of Black Folk*; Cohen, *The Jews in the Making
   of America*; Schrader, *The Germans in the Making of America* (all three
   1924 imprints verified in Internet Archive scans).
-- **Race and the Order**: southern councils' blackball exclusion of Black
-  applicants is stated by the National Catholic Register and acknowledged
-  obliquely in the Order's own account of the 1964 McDevitt reform ("to
+- **Race and the Order**: the National Catholic Register states that southern councils
+  had excluded Black men, without saying how; the blackball vote is described
+  by a Chicago archdiocesan paper (2000, a later recollection); the Order's own
+  account is oblique about the 1964 McDevitt reform ("to
   counter charges of racial discrimination"); BlackPast frames the 1909
   founding of the Knights of Peter Claver without reference to KofC
   exclusion. Record the framings; do not resolve them.
@@ -93,17 +94,17 @@ storyline, not scattered.
   not pinned to primary sources yet.
 - Supreme Knight day-level term dates rest on Wikipedia's consolidated list.
 
-## Current state (2026-08, bootstrap + Klan-collapse wave)
+## Current state (2026-12, after the deep-review corrections, kofc#25)
 
-- 52 events, 10 figures, 8 organizations, 52 references; threads declared
+- 57 events, 10 figures, 7 organizations, 88 references; threads declared
   (4 lanes: institution, anti-catholic-conflict, church-relations,
   public-action); no approvalLadder (not an apparition subject).
 - A dedicated dossier page, "The Knights and the Klan", at /{lang}/kkk/
   (conflict.js + the optional `conflictPage` data key): eight narrative
   sections citing the same references, plus a timeline derived from the
-  anti-catholic-conflict lane. The collapse section states the historians'
-  verdict — the Klan fell to its own scandals (Stephenson, 1925), and no
-  scholarly account reached credits the Order or street confrontation.
+  anti-catholic-conflict lane. The collapse section gives Shawn Lay's four
+  causes in full, "increased activism by opponents" included; no scholarly
+  account reached names the Order as a cause of the Klan's fall.
 - Three locales (en / es / pt); es and pt dictionaries are exact-key,
   hand-authored by the assistant, not human-reviewed
   (`_meta.humanReviewed: false`; the page banner says so).
