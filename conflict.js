@@ -57,7 +57,7 @@ function renderConflictIndexSection(page, ui, helpers) {
   return `    <section id="conflict-dossier">
       <h2>${esc(page.title)}</h2>
       <p>${esc(page.summary)}</p>
-      <p><a class="cta" href="${esc(page.slug)}/">${esc(ui.cdRead)}</a></p>
+      <p class="screen-only"><a class="cta" href="${esc(page.slug)}/">${esc(ui.cdRead)}</a></p>
     </section>
 `;
 }
