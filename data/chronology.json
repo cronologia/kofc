@@ -210,30 +210,14 @@
       "dateVerified": false,
       "dateNote": "1892; day not established in the sources reached.",
       "place": "New Haven, Connecticut, USA",
-      "title": "Associate members admitted; 6,000 Knights march for the Columbus quadricentennial",
-      "text": "The Order opens membership to non-insurance \"associate\" members, and six thousand Knights march in New Haven's parade for the four-hundredth anniversary of Columbus's landing — both per the Order's timeline. The Catholic Encyclopedia instead dates the first associate members to October 1893.",
+      "title": "Membership opened to associate members; 6,000 Knights march for the Columbus quadricentennial",
+      "text": "The Order passes laws opening membership to non-insurance \"associate\" members, and six thousand Knights march in New Haven's parade for the four-hundredth anniversary of Columbus's landing — both per the Order's timeline. The Catholic Encyclopedia says the first associate members were admitted in October 1893.",
       "sources": [
         "kofc-history-timeline",
         "cathen-1913-kofc"
       ],
       "threads": [
         "institution"
-      ],
-      "dateClaims": [
-        {
-          "year": 1892,
-          "by": "The Order's timeline, for the law admitting associate members",
-          "sources": [
-            "kofc-history-timeline"
-          ]
-        },
-        {
-          "year": 1893,
-          "by": "The Catholic Encyclopedia, for the first associate members admitted (October)",
-          "sources": [
-            "cathen-1913-kofc"
-          ]
-        }
       ]
     },
     {
@@ -951,7 +935,7 @@
       "year": 2018,
       "date": "2018-12-05",
       "dateVerified": true,
-      "dateNote": "5 December 2018: the published answers head each senator's questions \"Submitted December 5, 2018\". The Catholic press reported them on 21 December.",
+      "dateNote": "5 December 2018: in the published answers, the nominee states having been \"provided these questions on December 5, 2018\". Senator Harris's section carries that submission date; Senator Hirono's section is undated, and Catholic News Agency gives 5 December for it. The press report is of 21 December.",
       "place": "Washington, D.C., USA",
       "title": "Senators question a judicial nominee over Knights membership",
       "text": "In written questions, Senator Mazie Hirono tells judicial nominee Brian Buescher that the Knights of Columbus \"has taken a number of extreme positions\", citing its reported funding of California's Proposition 8, and asks whether Buescher would end the membership \"to avoid any appearance of bias\". Senator Kamala Harris calls the Order \"an all-male society\" and asks whether Buescher knew of its opposition to abortion and same-sex marriage on joining. Buescher answers that the Order cannot take political positions on behalf of its members. The Order's spokesperson tells Catholic News Agency that the questions echo an earlier anti-Catholicism; that reading is recorded as the Order's, not as a finding.",
