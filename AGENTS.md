@@ -344,9 +344,26 @@ AND has no snapshot** is marked `priorityArchive` — top of the queue for
 
 ## Data quality & sourcing rules
 
-<Adapt the subject-specific rules here: the project's disambiguations, its
-contested terrain, its primary sources. Keep the five core rules from the
-sourcing-rules skill verbatim in spirit.>
+The five rules of the `sourcing-rules` skill apply. On top of them, for this subject
+(the background is in `context.md`):
+
+1. **The "bogus oath" is a fabrication, and every mention says so.** Cite the
+   finding: the House committee's "spurious" (Congressional Record, 15 February
+   1913) or a court record. Do not quote the text where it could be read as real.
+2. **Say who fought whom.** Carnegie (1923) was townspeople and South Bend (1924)
+   Notre Dame students, not the Order. "Catholics against the Klan" is not
+   "the Knights against the Klan".
+3. **A hostile source proves its message only.** Klan papers are cited as evidence
+   of what the Klan printed, never for their claims.
+4. **The Order's own publications are partisan but documentary.** Attribute whatever
+   rests on them alone, the 1914 pamphlet included.
+5. **Race and the Order: record the framings, do not resolve them.** Each account of
+   who was excluded, and how, is given with its source.
+6. **A beatification judges a person's holiness.** It is an act about Fr. McGivney,
+   not about the Order.
+7. **Papal texts come from vatican.va,** not from paraphrases.
+8. **Look-alike bodies** (`disambiguation`): the Order of Malta, the Holy Sepulchre,
+   the Knights of Labor. The Columbian Squires are the Order's own programme.
 
 **If this project derives a searchable corpus** from PDFs, captions or scans,
 it ships a test beside the corpus asserting its SHAPE — nothing ending
